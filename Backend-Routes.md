@@ -43,6 +43,30 @@ Return one transaction info
     * Method: GET
     * URL: `/api/transactions/:transactionId`
     * Body: None
+* Return:
+    * Body:
+    ```
+    {
+      "id": 1,
+      "fromUserId": 1
+      "toUserId": 2,
+      "amount": 19900,
+      "note": "Pizza"
+      "createdAt": "timestamp",
+      "numberOfLikes": 4,
+      "numberOfComments": 3,
+      "comments": [
+        {
+          "id": 1,
+          "body": "Great dinner!",
+          "userId": 2,
+          "transactionId": 1,
+          "createdAt": "timestamp"
+        },
+        {...}
+      ]  
+    }
+    ```
 
 ## Get all transaction of user
 Return all transaction info
@@ -54,7 +78,7 @@ Return all transaction info
     * Body:
     ```
     {
-      UserTransactions: [
+      "UserTransactions": [
         {
           "id": 1,
           "fromUserId": 1
@@ -68,9 +92,10 @@ Return all transaction info
         {
           ...
         }
-      ]
-      FriendsTransactions: [...]
+      ],
+      "FriendsTransactions": [...]
     }
+    ```
 
 ## Create one transaction
 Creates and returns a new transaction
@@ -93,6 +118,27 @@ Return all open requests of the current user
     * Method: GET 
     * URL: `/api/requests`
     * Body: None
+* Return:
+    * Body:
+    * Body:
+    ```
+    {
+      "RequestTos": [
+        {
+          "id": 1,
+          "fromUserId": 1
+          "toUserId": 2,
+          "amount": 19900,
+          "note": "Pizza"
+          "createdAt": "timestamp"  
+        },
+        {
+          ...
+        }
+      ],
+      "RequestFroms": [...]
+    } 
+    ``` 
 
 ## Create an open request
 Return a newly created open request
