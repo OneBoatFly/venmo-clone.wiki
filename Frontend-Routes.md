@@ -4,6 +4,7 @@
   * Signup: /signup
 
 # Transactions
+  * Get details a transaction: /story/transactionId
   * Get all transactions: /
   * Create a transaction: /pay
 
