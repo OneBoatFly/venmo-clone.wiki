@@ -5,8 +5,7 @@
 * Users can log in or log out account anytime and will be redirected to the log in page.
 
 # Transactions
-* View all transactions by or to the current user
-* (Optional) View all transactions of the current user and friends
+* View all transactions by or to the current user and friends
 * Make a payment to users by email
 
 # Requests (full CRUD)
