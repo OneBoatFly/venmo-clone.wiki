@@ -107,49 +107,111 @@ Return deleted message
     * URL: `/api/requests`
     * Body: None
 
+# Comments (Full CRUD)
+## Get all comments of a transaction
+Return all comments of a transaction
+* Request
+    * Method: GET 
+    * URL: `/api/comments`
+    * Query parameter: `transactionId=1`
+    * Body: None
 
-# Direct Messages - Live Chat
-## Get direct messages 
-Return all messages from a group
-* Request:
-  * Method: GET
-  * URL: `/api/messages/groups/:groupId`
-  * Body: None
+## Create a comment
+Return a newly created comment
+* Request
+    * Method: POST
+    * URL: `/api/comments`
+    * Query parameter: `transactionId=1`
+    * Body: 
+        ```
+        {
+            "userId": 1,
+            "body": "great dinner!"
+        }
+        ```
 
-## Create a message from a group
-Create and return a new direct message
-* Request:
-  * Method: POST
-  * URL: `/api/messages/groups/:groupId`
-  * Body: 
-    ```
-    {
-        groupId: 1,
-        userId: 1,
-        context: “Hello World!”
-    }
-    ```
-
-# Search Messages
-## Get search messages results
-Return all messages responding to the keyword(s)
-* Request:
-  * Method: GET
-  * URL: `/api/messages/`
-  * Query Parameters:
-    * content: keywords
-  * Body: None
-
-## Update a user
-Return the updated user
+## Edit a comment
+Return the edited comment
 * Request:
     * Method: PUT
-    * URL: `/api/users/:id` 
+    * URL: `/api/comments`
+    * Query parameter: `transactionId=1`
     * Body:
         ```
         {
-            username: “blablabla”,
-            is_active: True,
-            status: "new status",
+            "userId": 1,
+            "body": "great brunch!"
         }
         ```
+
+## Delete a comment
+Return deleted message
+* Request
+    * Method: DELETE
+    * URL: `/api/comments`
+    * Query parameter: `transactionId=1`
+    * Body: None
+
+
+# Friends
+## Create a friend
+Return a friend
+* Request:
+  * Method: POST
+  * URL: `/api/friends`
+  * Body: 
+    ```
+    {
+        userTwoId: 2
+    }
+    ```
+
+## Delete a friend
+Return None
+* Request:
+  * Method: DELETE
+  * URL: `/api/friends`
+  * Body: 
+    ```
+    {
+        userTwoId: 2
+    }
+    ```
+
+# Likes
+## Like a transaction
+Return None
+* Request:
+  * Method: POST
+  * URL: `/api/likes`
+  * Query parameter: `transactionId=1`
+  * Body: None
+
+## Unlike a transaction
+Return None
+* Request:
+  * Method: DELETE
+  * URL: `/api/likes`
+  * Query parameter: `transactionId=1`
+  * Body: None
+
+# Search Users
+## Get search results
+Return all users responding to the keyword(s)
+* Request:
+  * Method: GET
+  * URL: `/api/search`
+  * Query Parameters:
+    * keyword="food"
+  * Body: None
+
+* Return:
+  * Body:
+    ```
+       {
+          Users: [{...}, {...}],
+          Comments: [{...}, {...}],
+          Transactions: [{...}, {...}],
+          Requests: [{...}, {...}]
+       }
+    ```
