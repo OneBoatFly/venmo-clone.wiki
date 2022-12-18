@@ -37,13 +37,6 @@ Return an authenticated user
       ```
 
 # Transactions
-## Get one transaction of user
-Return one transaction info by id
-* Request:
-    * Method: GET
-    * URL: `/api/transactions/:id`
-    * Body: None
-
 ## Get all transaction of user
 Return all transaction info
 * Request:
@@ -195,7 +188,7 @@ Return None
   * Query parameter: `transactionId=1`
   * Body: None
 
-# Search Users
+# Search by keyword
 ## Get search results
 Return all users responding to the keyword(s)
 * Request:
