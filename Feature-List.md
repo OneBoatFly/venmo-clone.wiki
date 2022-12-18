@@ -22,13 +22,13 @@
 * Update a comment to a transaction
 * Delete a sent comment by sender
 
-# Friends
-* Add a friend
-* Delete a friend
-
 # Likes
 * Like a transaction 
 * Unlike a transaction
+
+# Friends (optional)
+* Add a friend
+* Delete a friend
 
 # Search (optional)
 * Search by keyword and returns all related user, comment, transaction and open requests
