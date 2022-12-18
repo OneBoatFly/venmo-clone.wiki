@@ -6,7 +6,6 @@
 
 # Transactions
 * View all transactions by or to the current user
-* View one detail transaction by or to the current user
 * (Optional) View all transactions of the current user and friends
 * Make a payment to users by email
 
