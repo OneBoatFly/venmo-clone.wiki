@@ -1,10 +1,11 @@
 # Users
-* Users can create an account with full name, email address, and password. 
-* Validation response will be provided when inputs are invalid and when error occur.
-* New users without an account can log in as demo user.
-* Users can log in or log out account anytime and will be redirected to the log in page.
+* Users can create an account with full name, email address, and password
+* Validation response will be provided when inputs are invalid and when error occur
+* New users without an account can log in as demo user
+* Users can log in or log out account anytime and will be redirected to the log in page
 
 # Transactions
+* View one transactio detail by id
 * View all transactions related to the current user
 * Make a payment to users by email
 
