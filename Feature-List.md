@@ -30,7 +30,7 @@
 * Like a transaction 
 * Unlike a transaction
 
-# Search
+# Search (optional)
 * Search people by name or email
-* (Optional) search user transaction by notes, receiver names, comments
+* Search user transaction by notes, receiver names, comments
 
