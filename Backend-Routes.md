@@ -154,6 +154,13 @@ Return deleted message
 
 
 # Friends
+## Add a friend
+Return a list of friends of the users
+* Request:
+  * Method: GET
+  * URL: `/api/friends`
+  * Body: None
+
 ## Create a friend
 Return a friend
 * Request:
