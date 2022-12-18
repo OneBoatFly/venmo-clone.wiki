@@ -25,6 +25,7 @@
 * Unlike a transaction
 
 # Friends
+* Get all friends
 * Add a friend
 * Delete a friend
 
