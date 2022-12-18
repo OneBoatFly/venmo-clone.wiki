@@ -20,6 +20,9 @@
   * Update a comment: /story/transactionId
   * Delete a comment: /story/transactionId
 
+# Friends
+  * See, add and delete a friend: /friends
+
 # Likes
   * Like & Unlike: /story/transactionId
 
