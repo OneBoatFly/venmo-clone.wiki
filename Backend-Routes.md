@@ -37,6 +37,13 @@ Return an authenticated user
       ```
 
 # Transactions
+## Get one transaction detail by id
+Return one transaction info
+* Request:
+    * Method: GET
+    * URL: `/api/transactions/:transactionId`
+    * Body: None
+
 ## Get all transaction of user
 Return all transaction info
 * Request:
