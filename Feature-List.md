@@ -5,7 +5,7 @@
 * Users can log in or log out account anytime and will be redirected to the log in page
 
 # Transactions
-* View one transactio detail by id
+* View one transaction detail by id
 * View all transactions related to the current user
 * Make a payment to users by email
 
