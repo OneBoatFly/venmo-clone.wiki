@@ -24,7 +24,7 @@
 * Like a transaction 
 * Unlike a transaction
 
-# Friends (optional)
+# Friends
 * Add a friend
 * Delete a friend
 
