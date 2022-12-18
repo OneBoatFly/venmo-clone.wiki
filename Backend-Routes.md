@@ -50,6 +50,27 @@ Return all transaction info
     * Method: GET
     * URL: `/api/transactions`
     * Body: None
+* Return:
+    * Body:
+    ```
+    {
+      UserTransactions: [
+        {
+          "id": 1,
+          "fromUserId": 1
+          "toUserId": 2,
+          "amount": 19900,
+          "note": "Pizza"
+          "createdAt": "timestamp",
+          "numberOfLikes": 4,
+          "numberOfComments": 3     
+        },
+        {
+          ...
+        }
+      ]
+      FriendsTransactions: [...]
+    }
 
 ## Create one transaction
 Creates and returns a new transaction
