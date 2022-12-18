@@ -31,6 +31,5 @@
 * Unlike a transaction
 
 # Search (optional)
-* Search people by name or email
-* Search user transaction by notes, receiver names, comments
+* Search by keyword and returns all related user, comment, transaction and open requests
 
