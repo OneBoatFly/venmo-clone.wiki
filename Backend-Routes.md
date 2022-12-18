@@ -154,7 +154,7 @@ Return deleted message
 
 
 # Friends
-## Add a friend
+## Get a friend
 Return a list of friends of the users
 * Request:
   * Method: GET
