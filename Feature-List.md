@@ -4,19 +4,22 @@
 * New users without an account can log in as demo user.
 * Users can log in or log out account anytime and will be redirected to the log in page.
 
-# Transactions (full CRUD)
+# Transactions
 * View all transactions by or to the current user
 * View one detail transaction by or to the current user
 * (Optional) View all transactions of the current user and friends
-* Make a request to users by email
 * Make a payment to users by email
-* Update the amount, user, memo about a request or payment if transaction is not final
-* Delete a transaction if transaction is not final
+
+# Requests (full CRUD)
+* View all requests to and from the current user
+* Make a request to users by email
+* Update the amount and memo about a request
+* Delete a request by cancel, decline or make a payment
 
 # Comments (full CRUD)
 * View all comments of a transaction
 * Make a comment to a transaction
-* Update a sent comment by sender
+* Update a comment to a transaction
 * Delete a sent comment by sender
 
 # Friends
