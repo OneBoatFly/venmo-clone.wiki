@@ -4,16 +4,16 @@
 * New users without an account can log in as demo user
 * Users can log in or log out account anytime and will be redirected to the log in page
 
-# Transactions (partial CRUD)
-* View one transaction detail by id
-* View all transactions related to the current user
-* Make a payment to users by email
-
 # Open Requests (full CRUD)
 * View all requests to and from the current user
 * Make a request to users by email
 * Update the amount and memo about a request
 * Delete a request by cancel, decline or make a payment
+
+# Transactions (partial CRUD)
+* View one transaction detail by id
+* View all transactions related to the current user
+* Make a payment to users by email
 
 # Comments (full CRUD)
 * View all comments of a transaction
