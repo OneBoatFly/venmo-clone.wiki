@@ -21,15 +21,15 @@
 * Update a comment to a transaction
 * Delete a sent comment by sender
 
-# Friends (full CRUD)
+# Likes (partial CRUD)
+* Like a transaction 
+* Unlike a transaction
+
+# Friends (full CRUD) BONUS
 * Get all friends
 * Add a friend
 * Edit (confirm acceptance) of a friend
 * Delete a friend
-
-# Likes (partial CRUD) BONUS
-* Like a transaction 
-* Unlike a transaction
 
 # Search (optional) BONUS
 * Search by keyword and returns all related user, comment, transaction and open requests
