@@ -158,11 +158,10 @@ Return a newly created open request
 Return the edited open request
 * Request:
     * Method: PUT
-    * URL: `/api/requests` 
+    * URL: `/api/requests/:requestId` 
     * Body:
         ```
         {
-            "toUserId": 1,
             "amount": 19900,
             "note": "Pizza"
         }
