@@ -162,6 +162,7 @@ Return the edited open request
     * Body:
         ```
         {
+            "toUserId": 1,
             "amount": 19900,
             "note": "Pizza"
         }
