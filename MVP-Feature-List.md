@@ -9,7 +9,7 @@
 * View all transactions related to the current user
 * Make a payment to users by email
 
-# Requests (full CRUD)
+# Open Requests (full CRUD)
 * View all requests to and from the current user
 * Make a request to users by email
 * Update the amount and memo about a request
