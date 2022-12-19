@@ -1,4 +1,4 @@
-## Users
+## Users (Partial CRUD)
 
 ### Sign Up
 
@@ -36,27 +36,11 @@
     * [ ] I can log out of my account and be redirected to the `/login` page.
       * So that I can easily log out to keep my information secure.
 
-
-## Transactions
-
-### View Transactions
-
-* As a logged in user, I want to be able to view my transactions ordered by time with most recent ones at the top. 
-* When I'm on the home page: 
-  * [ ] I can view my transactions. So that I can easily access each transaction.
-
-### Create Channels 
-
-* As a logged in user, I want to be able to create a transaction. 
-* When I'm on the home page: 
-  * [ ] I can click the ‘Pay or request’ button that takes me to the `/pay` page where I can enter an amount, a note, receiver for the transaction. 
-  * [ ] I can click 'Pay' to create the transaction and will be redirected back to the home page with the newly created transaction showing at the top.
-
 ## Open Requests (Full CRUD)
 
 ### Get All Requests
 
-* As a logged-in user, I want to see a list of all my open requests so that I can manage may payments. 
+* As a logged-in user, I want to see a list of all my open requests so that I can manage my outstanding payments or pending requests. 
 * When I'm on the home page: 
   * [ ] I can click the ‘Open’ button that takes me to the `/open` page where I see two tabs, one for open requests I sent and one for outstanding payments. 
   * [ ] Open requests ordered by dates. 
@@ -82,7 +66,22 @@
 * As a logged-in user, I want to cancel a request I made or decline a request from others so that I can signify if I still need the payment or refuse to make a payment. 
   * When I'm on the `/pay` page, I can click an 'Cancel' or 'Decline' button and the `/pay` page will be updated with the new information.
 
-## Comments
+## Transactions (Partial CRUD)
+
+### View Transactions
+
+* As a logged in user, I want to be able to view my transactions ordered by time with most recent ones at the top. 
+* When I'm on the home page: 
+  * [ ] I can view my transactions. So that I can easily access each transaction.
+
+### Create Transactions 
+
+* As a logged in user, I want to be able to create a transaction. 
+* When I'm on the home page: 
+  * [ ] I can click the ‘Pay or request’ button that takes me to the `/pay` page where I can enter an amount, a note, receiver for the transaction. 
+  * [ ] I can click 'Pay' to create the transaction and will be redirected back to the home page with the newly created transaction showing at the top.
+
+## Comments (Full CRUD)
 
 ### Get Comments
 
@@ -112,32 +111,7 @@
 * When I'm on the `/story/transactionId`, I'll also see a delete button next to each of my comments:
   * [ ] When I click on the delete button, the comment will disappear.
 
-## Friends
-
-### See all friends
-
-* As a logged-in user, I want to be able to see all my friends. 
-* When I'm on the home page, I can click a 'friend' button and be directed to the `/friends` page showing a list of friends I have.
-  * [ ] I can see a search bar allowing me to search users.
-  * [ ] I can see a list of pending friend requests at the top of the page.
-  * [ ] I can see a list of friends after the pending request list.
-  
-
-### Add a friend
-
-* As a logged-in user, I want to be able to add a friend. 
-* When I'm on the `/friends` page, I can search users by emais.
-  * [ ] I can click on a user in the search result.
-  * [ ] I can click an 'Add friend' button to send a friend request.
-  * [ ] In the pending friend list, I can click an 'Accept' button to accept the friend request.
-
-
-### Delete a friend
-
-* As a logged-in user, I want to be able to unfriend a user. 
-  * When I'm on the `/friends` page, I can click an 'Unfriend' button next to each friend.
-
-## Likes
+## Likes (partial CRUD)
 
 ### Like a transaction
 
@@ -150,3 +124,27 @@
 * As a logged-in user, I want to be able to cancel likes I made to my transactions. 
   * When I'm on the home page, I can click a heart icon button and the number of like will go down.
   * When I'm on the `/story/transactionId`, I can click a heart icon button and the number of like will go down.
+
+
+## Friends (Full CRUD) BONUS
+
+### See all friends
+
+* As a logged-in user, I want to be able to see all my friends. 
+* When I'm on the home page, I can click a 'friend' button and be directed to the `/friends` page showing a list of friends I have.
+  * [ ] I can see a search bar allowing me to search users.
+  * [ ] I can see a list of pending friend requests at the top of the page.
+  * [ ] I can see a list of friends after the pending request list.
+  
+### Add a friend
+
+* As a logged-in user, I want to be able to add a friend. 
+* When I'm on the `/friends` page, I can search users by emais.
+  * [ ] I can click on a user in the search result.
+  * [ ] I can click an 'Add friend' button to send a friend request.
+  * [ ] In the pending friend list, I can click an 'Accept' button to accept the friend request.
+
+### Delete a friend
+
+* As a logged-in user, I want to be able to unfriend a user. 
+  * When I'm on the `/friends` page, I can click an 'Unfriend' button next to each friend.
