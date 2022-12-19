@@ -168,10 +168,10 @@ Return the edited open request
         ```
 
 ## Delete an open request
-Return deleted message
+Return None
 * Request
     * Method: DELETE
-    * URL: `/api/requests`
+    * URL: `/api/requests/:requestId`
     * Body: None
 
 # Comments (Full CRUD)
@@ -192,7 +192,6 @@ Return a newly created comment
     * Body: 
         ```
         {
-            "userId": 1,
             "body": "great dinner!"
         }
         ```
@@ -201,12 +200,10 @@ Return a newly created comment
 Return the edited comment
 * Request:
     * Method: PUT
-    * URL: `/api/comments`
-    * Query parameter: `transactionId=1`
+    * URL: `/api/comments/:commentId`
     * Body:
         ```
         {
-            "userId": 1,
             "body": "great brunch!"
         }
         ```
@@ -215,42 +212,51 @@ Return the edited comment
 Return deleted message
 * Request
     * Method: DELETE
-    * URL: `/api/comments`
+    * URL: `/api/comments/:commentId`
     * Query parameter: `transactionId=1`
     * Body: None
 
 
-# Friends
-## Get a friend
+# Friends (Full CRUD)
+## Get all friend
 Return a list of friends of the users
 * Request:
   * Method: GET
   * URL: `/api/friends`
   * Body: None
+* Return:
+  ```
+  {
+    "Friends": [...],
+    'PendingFriendsFrom': [...],
+    'PendingFriendsTo': [...]
+  }
+  ```
 
-## Create a friend
-Return a friend
+## Create a friend request
+Return None
 * Request:
   * Method: POST
   * URL: `/api/friends`
-  * Body: 
-    ```
-    {
-        userTwoId: 2
-    }
-    ```
+  * Query parameter: `to_user_id=2`
+  * Body: None
+
+## Accept a friend request
+Return None
+* Request:
+  * Method: PATCH
+  * URL: `/api/friends`
+  * Query parameter: `from_user_id=1`
+  * Body: None
 
 ## Delete a friend
 Return None
 * Request:
   * Method: DELETE
   * URL: `/api/friends`
-  * Body: 
-    ```
-    {
-        userTwoId: 2
-    }
-    ```
+  * Query parameter: `unfriend_user_id=2`
+  * Body: None
+
 
 # Likes
 ## Like a transaction
