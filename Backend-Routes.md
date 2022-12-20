@@ -148,7 +148,7 @@ Return a newly created open request
     * Body: 
         ```
         {
-            "toUserId": 1,
+            "to_user_id": 1,
             "amount": 19900,
             "note": "Pizza"
         }
