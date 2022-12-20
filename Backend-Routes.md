@@ -168,7 +168,7 @@ Return the edited open request
         ```
 
 ## Delete an open request
-Return None
+Return success message
 * Request
     * Method: DELETE
     * URL: `/api/requests/:requestId`
@@ -234,7 +234,7 @@ Return a list of friends of the users
   ```
 
 ## Create a friend request
-Return None
+Return friend request
 * Request:
   * Method: POST
   * URL: `/api/friends`
@@ -242,7 +242,7 @@ Return None
   * Body: None
 
 ## Accept a friend request
-Return None
+Return friend request
 * Request:
   * Method: PATCH
   * URL: `/api/friends`
@@ -250,7 +250,7 @@ Return None
   * Body: None
 
 ## Delete a friend
-Return None
+Return success message
 * Request:
   * Method: DELETE
   * URL: `/api/friends`
