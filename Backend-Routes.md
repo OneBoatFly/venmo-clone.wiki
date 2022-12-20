@@ -213,7 +213,6 @@ Return deleted message
 * Request
     * Method: DELETE
     * URL: `/api/comments/:commentId`
-    * Query parameter: `transactionId=1`
     * Body: None
 
 
