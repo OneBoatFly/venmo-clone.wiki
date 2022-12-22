@@ -5,7 +5,7 @@
 
 # Transactions
   * Get details a transaction: /story/transactionId
-  * Get all transactions: /
+  * Get all transactions: /account
   * Create a transaction: /pay
 
 # Open Requests 
